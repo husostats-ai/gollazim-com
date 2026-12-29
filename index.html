@@ -54,6 +54,10 @@ a:focus-visible{outline:2px solid #FFB27A;outline-offset:3px}
 @keyframes dtact{0%{background:#FF7A1A;width:22px}22%{background:#FF7A1A;width:22px}26%{background:#3A4A6A;width:8px}100%{background:#3A4A6A;width:8px}}
 @media(prefers-reduced-motion:reduce){.sl,.cap,.dt{animation:none}.s1,.c1{opacity:1}.d1{background:#FF7A1A;width:22px}}
 @media(max-width:600px){.car{margin:0 -16px;padding:14px 10px 16px;border-radius:16px}.car-top{margin-bottom:12px}.disc{padding-right:76px}}
+.ozk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:20px}
+.ozk>div{min-width:0;overflow-wrap:break-word}
+@media(max-width:1023px){.ozk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ozk{grid-template-columns:minmax(0,1fr)}}
 body{padding-bottom:88px}
 .legal{max-width:760px;padding:24px 0 96px;color:#B4BFD3;font-size:17px;line-height:1.7}
 .legal h1{font-family:'Space Grotesk',sans-serif;font-size:44px;line-height:1.1;color:#E8EDF6;margin:0 0 24px;letter-spacing:-0.02em}
@@ -110,11 +114,13 @@ body{padding-bottom:88px}
 <div id="ozellikler" style="padding:24px 0 96px">
 <div style="font-size:13px;color:#FFB27A;letter-spacing:0.08em;font-weight:600">NELER VAR</div>
 <h2 style="font-family:'Space Grotesk',sans-serif;font-size:40px;line-height:1.1;margin:12px 0 36px;letter-spacing:-0.01em">Tek ekranda, aynı düzende.</h2>
-<div style="display:flex;flex-wrap:wrap;gap:20px">
-<div style="flex:1 1 200px;background:#121B30;border:1px solid #23314F;border-radius:16px;padding:24px"><div style="font-family:'Space Grotesk',sans-serif;font-size:15px;color:#FF7A1A;font-weight:700">01</div><h3 style="margin:10px 0 8px;font-size:19px">Günlük maç taraması</h3><p style="margin:0;color:#B4BFD3;font-size:15px">Her gün seçili liglerdeki maçlar tek listede toplanır.</p></div>
-<div style="flex:1 1 200px;background:#121B30;border:1px solid #23314F;border-radius:16px;padding:24px"><div style="font-family:'Space Grotesk',sans-serif;font-size:15px;color:#FF7A1A;font-weight:700">02</div><h3 style="margin:10px 0 8px;font-size:19px">Yüzdeler yan yana</h3><p style="margin:0;color:#B4BFD3;font-size:15px">İki farklı yüzde karşılaştırılır; aradaki fark tek bakışta görünür.</p></div>
-<div style="flex:1 1 200px;background:#121B30;border:1px solid #23314F;border-radius:16px;padding:24px"><div style="font-family:'Space Grotesk',sans-serif;font-size:15px;color:#FF7A1A;font-weight:700">03</div><h3 style="margin:10px 0 8px;font-size:19px">Öne çıkan veriler</h3><p style="margin:0;color:#B4BFD3;font-size:15px">Takımın ligine göre dikkat çeken istatistik satırları listelenir.</p></div>
-<div style="flex:1 1 200px;background:#121B30;border:1px solid #23314F;border-radius:16px;padding:24px"><div style="font-family:'Space Grotesk',sans-serif;font-size:15px;color:#FF7A1A;font-weight:700">04</div><h3 style="margin:10px 0 8px;font-size:19px">Aralarındaki maçlar</h3><p style="margin:0;color:#B4BFD3;font-size:15px">İki takımın geçmiş karşılaşmaları tek çubukta özetlenir.</p></div>
+<div class="ozk">
+<div style="background:#121B30;border:1px solid #23314F;border-radius:16px;padding:24px"><div style="font-family:'Space Grotesk',sans-serif;font-size:15px;color:#FF7A1A;font-weight:700">01</div><h3 style="margin:10px 0 8px;font-size:19px">Günlük maç taraması</h3><p style="margin:0;color:#B4BFD3;font-size:15px">Her gün seçili liglerdeki maçlar tek listede toplanır.</p></div>
+<div style="background:#121B30;border:1px solid #23314F;border-radius:16px;padding:24px"><div style="font-family:'Space Grotesk',sans-serif;font-size:15px;color:#FF7A1A;font-weight:700">02</div><h3 style="margin:10px 0 8px;font-size:19px">Yüzdeler yan yana</h3><p style="margin:0;color:#B4BFD3;font-size:15px">İki farklı yüzde karşılaştırılır; aradaki fark tek bakışta görünür.</p></div>
+<div style="background:#121B30;border:1px solid #23314F;border-radius:16px;padding:24px"><div style="font-family:'Space Grotesk',sans-serif;font-size:15px;color:#FF7A1A;font-weight:700">03</div><h3 style="margin:10px 0 8px;font-size:19px">Öne çıkan veriler</h3><p style="margin:0;color:#B4BFD3;font-size:15px">Takımın ligine göre dikkat çeken istatistik satırları listelenir: ilk 30 dakikadaki gol payı, gol yemediği maçlar, son 5 maç.</p></div>
+<div style="background:#121B30;border:1px solid #23314F;border-radius:16px;padding:24px"><div style="font-family:'Space Grotesk',sans-serif;font-size:15px;color:#FF7A1A;font-weight:700">04</div><h3 style="margin:10px 0 8px;font-size:19px">Aralarındaki maçlar</h3><p style="margin:0;color:#B4BFD3;font-size:15px">İki takımın geçmiş karşılaşmaları tek çubukta özetlenir.</p></div>
+<div style="background:#121B30;border:1px solid #23314F;border-radius:16px;padding:24px"><div style="font-family:'Space Grotesk',sans-serif;font-size:15px;color:#FF7A1A;font-weight:700">05</div><h3 style="margin:10px 0 8px;font-size:19px">Yapay zekâ yorumları</h3><p style="margin:0;color:#B4BFD3;font-size:15px">Seçili maçlar için istatistiklere dayanan kısa yorumlar; sonucu garanti etmez.</p></div>
+<div style="background:#121B30;border:1px solid #23314F;border-radius:16px;padding:24px"><div style="font-family:'Space Grotesk',sans-serif;font-size:15px;color:#FF7A1A;font-weight:700">06</div><h3 style="margin:10px 0 8px;font-size:19px">Golcüler ve asistler</h3><p style="margin:0;color:#B4BFD3;font-size:15px">Takımın golcüleri ve en çok asist yapan oyuncular tek yerde görünür.</p></div>
 </div></div>
 
 <div id="nasil" style="padding:0 0 96px">
