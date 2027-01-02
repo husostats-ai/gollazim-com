@@ -77,6 +77,34 @@ a:focus-visible{outline:2px solid #FFB27A;outline-offset:3px}
 .orn-kat{flex:1 1 0;min-width:0;font-weight:600}
 .orn-yildiz{white-space:nowrap;color:#FFB27A;letter-spacing:0.08em}
 .orn-yuzde{min-width:56px;text-align:right;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px}
+#ornek-takim{margin-top:20px;border-top:1px solid #23314F;padding-top:8px;font-size:13px;line-height:18px;color:#8D9AB2}
+.orn-tablo{width:100%;table-layout:fixed;border-collapse:collapse}
+.orn-tablo th,.orn-tablo td{padding:7px 4px;text-align:left;vertical-align:middle;font-weight:400;border-top:1px solid #23314F;overflow-wrap:anywhere}
+.orn-tablo thead td{width:24%}
+.orn-tablo tr>:first-child{padding-left:0}
+.orn-tablo thead th,.orn-tablo thead td{border-top:0}
+.orn-tablo thead th{font-weight:600}
+.orn-tablo thead th,.orn-tablo tbody td{color:#E8EDF6}
+.orn-tek{display:inline-block}
+.orn-oyuncu{display:flex;flex-wrap:wrap;column-gap:8px;max-width:220px}
+.orn-oyuncu>:first-child{min-width:0}
+.orn-oyuncu>:last-child{margin-left:auto}
+.orn-form{display:flex;gap:2px}
+.orn-form span{flex:0 1 20px;min-width:0;height:20px;line-height:18px;box-sizing:border-box;border:1px solid;border-radius:4px;text-align:center;font-size:11px;font-weight:700}
+.orn-G{color:#22C55E;background:#0D3D47;border-color:#157050 !important}
+.orn-B{color:#FCD34D;background:#273C40;border-color:#766D36 !important}
+.orn-M{color:#FCA5A5;background:#252D44;border-color:#713644 !important}
+#ornek-takim p{margin:10px 0 0}
+#ornek-takim p b{color:#E8EDF6;font-weight:600}
+.orn-cubuk{display:flex;gap:2px;height:36px;margin-top:8px;border-radius:6px;overflow:hidden;color:#0A1020;font-size:12px;line-height:15px}
+.orn-cubuk>span{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;white-space:nowrap}
+.orn-ev{background:#FF7A1A}.orn-ber{background:#8D9AB2}.orn-dep{background:#7DD3FC}
+.orn-adlar{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;margin-top:6px;font-size:12px}
+.orn-adlar>:last-child{text-align:right}
+.orn-adlar i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px}
+#ornek-takim .orn-toplam{margin-top:2px;text-align:center;font-size:12px}
+#ornek-takim .orn-not{margin-top:2px;font-size:12px}
+@media(max-width:600px){.orn-kutu{padding:20px 16px}#ornek-takim{font-size:12px;line-height:16px}.orn-tablo thead td{width:30%}}
 .orn-gorsel{flex:0 1 320px;min-width:0;margin:0 auto}
 .orn-gorsel img{display:block;width:100%;height:auto;border:1px solid #23314F;border-radius:16px;background:#121B30;box-sizing:border-box}
 .orn-alt{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;margin-top:24px;font-size:13px;color:#8D9AB2}
@@ -140,7 +168,7 @@ body{padding-bottom:88px}
 <h2 id="ornek-tarih" style="font-family:'Space Grotesk',sans-serif;font-size:40px;line-height:1.1;margin:12px 0 36px;letter-spacing:-0.01em"></h2>
 <div class="orn">
 <div class="orn-sol">
-<div class="orn-kutu"><div class="orn-etiket">Maç kartı</div><h3 id="ornek-kart-mac"></h3><p class="orn-ust" id="ornek-kart-ust"></p><ul id="ornek-kategoriler"></ul></div>
+<div class="orn-kutu"><div class="orn-etiket">Maç kartı</div><h3 id="ornek-kart-mac"></h3><p class="orn-ust" id="ornek-kart-ust"></p><ul id="ornek-kategoriler"></ul><div id="ornek-takim" hidden></div></div>
 <div class="orn-kutu"><div class="orn-etiket">Bu maçın öne çıkan verileri</div><h3 id="ornek-satir-mac"></h3><p class="orn-ust" id="ornek-satir-ust"></p><ul id="ornek-satirlar"></ul></div>
 </div>
 <div class="orn-gorsel" id="ornek-gorsel" hidden></div>
